@@ -1,0 +1,25 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "description": "Enter the IP address of your RAKO Bridge",
+        "data": {
+          "host": "Host IP Address"
+        }
+      },
+      "reconfigure": {
+        "description": "Update the IP address of your RAKO Bridge",
+        "data": {
+          "host": "Host IP Address"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to RAKO Bridge. Please check the IP address and ensure the bridge is online.",
+      "unknown": "Unexpected error occurred. Please try again."
+    },
+    "abort": {
+      "already_configured": "This RAKO Bridge is already configured."
+    }
+  }
+}
